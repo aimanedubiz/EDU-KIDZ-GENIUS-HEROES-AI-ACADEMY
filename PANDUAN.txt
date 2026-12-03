@@ -1,4 +1,3 @@
-EDU KIDZ AI ACADEMY V35
-Ekstrak ZIP. Muat naik index.html dan folder assets ke root GitHub Pages. Jangan muat naik ZIP sahaja.
-Uji melalui URL HTTPS: mula belajar, kuiz, sambung selepas tutup tab, sandaran/pulih, video dan sijil.
-Kemajuan disimpan dalam pelayar; buat sandaran sebelum bertukar peranti. Simulasi bukan penjana AI sebenar. Audio narator tidak disertakan.
+EDU KIDZ AI ACADEMY — FINAL
+Ekstrak ZIP. Muat naik index.html dan folder assets ke akar repositori GitHub Pages.
+Kemajuan disimpan pada pelayar; gunakan fungsi sandaran untuk pindah peranti. Makmal menggunakan aplikasi AI sebenar melalui pautan; simulator akademi bukan AI sebenar. Tiada narator suara.
